@@ -1,0 +1,23 @@
+services:
+  - type: web
+    name: freshrss
+    runtime: docker
+    plan: free
+    healthCheckPath: /healthz.php
+    envVars:
+      - key: TZ
+        value: Africa/Cairo
+      - key: CRON_MIN
+        value: "*/15"
+      - key: HF_SYNC_INTERVAL
+        value: "300"
+      - key: FRESHRSS_LANGUAGE
+        value: ar
+      - key: FRESHRSS_ADMIN_USER
+        value: admin
+      - key: FRESHRSS_ADMIN_PASSWORD
+        sync: false
+      - key: HF_REPO_ID
+        sync: false
+      - key: HF_TOKEN
+        sync: false

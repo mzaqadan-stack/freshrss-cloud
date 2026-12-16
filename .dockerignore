@@ -1,0 +1,7 @@
+.migration_stage/
+.migration_venv/
+.env
+exported_data/
+__pycache__/
+*.pyc
+.git/
